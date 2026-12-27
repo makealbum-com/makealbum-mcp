@@ -1,5 +1,7 @@
 # MakeAlbum MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-makealbum-com-makealbum-mcp-9213c642/badge.svg)](https://www.tensorblock.co/mcp/servers/github-makealbum-com-makealbum-mcp-9213c642)
+
 [MakeAlbum](https://makealbum.com) turns 30 to 500 of your photos into a finished photo album, printed as a layflat hardcover book. This is its public MCP server. With it, an AI assistant can look up current formats, prices, delivery dates and countries instead of guessing.
 
 | | |
