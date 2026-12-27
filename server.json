@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.makealbum-com/makealbum",
+  "title": "MakeAlbum",
+  "description": "MakeAlbum printed photo books: formats, prices by page count and country, delivery dates. No key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://makealbum.com",
+  "repository": {
+    "url": "https://github.com/makealbum-com/makealbum-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://makealbum.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://makealbum.com/mcp"
+    }
+  ]
+}
